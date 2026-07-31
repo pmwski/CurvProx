@@ -162,7 +162,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--run_dir', default='runs')
     parser.add_argument('--select', default='final', choices=['final', 'best'], help="'best' selects the step with the highest OOD acc, which is OOD model selection -- reporting only")
-    parser.add_argument('--eval_kind', default='all', choices=['all', 'raw', 'ema', 'wise', 'ema_wise'])
+    parser.add_argument('--eval_kind', default='all', choices=['all', 'raw', 'ema', 'wise', 'ema_wise', 'final', 'sharpness'], help="'final' selects the large end-of-training OOD eval, which is the number to report; 'raw' is the small per-step probe")
     parser.add_argument('--sort_by', default='ood', choices=['ood', 'val'])
     parser.add_argument('--baseline', default=None, help='tag to compute paired per-seed deltas against, e.g. main_lora')
     args = parser.parse_args()
