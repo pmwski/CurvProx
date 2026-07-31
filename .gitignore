@@ -1,0 +1,12 @@
+# HuggingFace cache -- paths.py pins HF_HOME here, so this fills with the SST-2 and
+# Amazon Polarity downloads (~3 GB). Regenerated automatically on first run.
+datasets/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# local scratch
+*.tmp
+.DS_Store
